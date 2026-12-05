@@ -8,35 +8,31 @@
   <body>
     <a-scene>
       
-      <!-- OBJETO 2D: Cielo con nubes (Imagen 360 o esférica) -->
-      <!-- Se usa el archivo sky-with-clouds.jpg -->
+      <!-- Cielo con nubes -->
       <a-sky src="sky-with-clouds.jpg" rotation="0 -130 0"></a-sky>
 
-      <!-- OBJETO 2D: Piso de pasto (Imagen) -->
-      <!-- Se usa el archivo green-grass-field-background.jpg -->
-      <!-- Si la imagen no carga, el "color" de respaldo será verde -->
+      <!-- Piso de pasto -->
       <a-image 
         src="green-grass-field-background.jpg" 
         position="0 0 -5" 
         rotation="-90 0 0" 
-        width="30" 
-        height="30">
+        width="40" 
+        height="40">
       </a-image>
 
-      <!-- OBJETO 3D: Tu modelo de los hongos de Blender -->
-      <!-- Asegúrate de que el archivo se llame exactamente HONGOS.glb -->
+      <!-- HONGOS: Reducidos de escala y movidos al fondo -->
       <a-entity 
         gltf-model="url(HONGOS.glb)" 
-        position="0 0 -7" 
-        scale="1 1 1">
+        position="0 0 -8" 
+        scale="0.5 0.5 0.5">
       </a-entity>
 
-      <!-- Luces para iluminar la escena -->
+      <!-- Luces -->
       <a-light type="ambient" color="#FFFFFF" intensity="0.6"></a-light>
       <a-light type="directional" color="#FFFFFF" intensity="1" position="2 5 3"></a-light>
 
-      <!-- Cámara y controles de movimiento -->
-      <a-entity camera look-controls wasd-controls position="0 1.6 2"></a-entity>
+      <!-- CÁMARA: Movida mucho más atrás (Z=8) para ver todo desde lejos -->
+      <a-entity camera look-controls wasd-controls position="0 1.6 8"></a-entity>
       
     </a-scene>
   </body>
